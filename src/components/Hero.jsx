@@ -1,8 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { Test } from "./Test";
 
 export default function Hero() {
   return (
+    <>
+    <Test/>
     <section
       id="hero"
       className="relative min-h-screen flex items-center justify-center text-center overflow-hidden 
@@ -53,5 +56,6 @@ export default function Hero() {
         </div>
       </motion.div>
     </section>
+    </>
   );
 }

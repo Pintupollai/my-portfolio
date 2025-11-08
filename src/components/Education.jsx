@@ -24,13 +24,13 @@ export default function Education() {
       name: "Full Stack Web Development Training",
       org: "Naresh i Technologies, Hyderabad",
       year: "2025",
-      link: "https://www.google.com",
+      link: "https://drive.google.com/file/d/1bQUBQz9JBSE44UEbV22cxXV-z-tGyl_-/view",
     },
     {
       name: "Web Development Course",
       org: "Apna College",
       year: "2024",
-      link: "https://www.google.com",
+      link: "https://drive.google.com/file/d/1X__UKBAdY1bAYfQqQ_f8n6Pk9M8BoF9h/view?usp=drivesdk",
     },
   ];
 
@@ -108,4 +108,3 @@ export default function Education() {
     </section>
   );
 }
-

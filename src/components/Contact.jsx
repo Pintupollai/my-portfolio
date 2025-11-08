@@ -32,14 +32,14 @@ const Contact = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
           {/* LinkedIn */}
           <a
-            href="https://www.linkedin.com"
+            href="https://www.linkedin.com/in/pintu-pollai-" 
             target="_blank"
             rel="noopener noreferrer"
             className="group backdrop-blur-md bg-white/30 border border-white/40 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 p-8 w-full max-w-xs flex flex-col items-center"
           >
             <FaLinkedin className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">LinkedIn</h3>
-            <p className="text-sm text-gray-600">linkedin.com/in/yourname</p>
+            <p className="text-sm text-gray-600">linkedin.com/in/pintu-pollai-</p>
           </a>
 
           {/* GitHub */}
@@ -51,7 +51,7 @@ const Contact = () => {
           >
             <FaGithub className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">GitHub</h3>
-            <p className="text-sm text-gray-600">github.com/yourname</p>
+            <p className="text-sm text-gray-600">github.com/pintupollai</p>
           </a>
 
           {/* Instagram */}
@@ -63,36 +63,36 @@ const Contact = () => {
           >
             <FaInstagram className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">Instagram</h3>
-            <p className="text-sm text-gray-600">@yourusername</p>
+            <p className="text-sm text-gray-600">@pintupollai</p>
           </a>
 
           {/* Email */}
           <a
-            href="mailto:youremail@gmail.com"
+            href="pintupollai7@gmail.com"
             className="group backdrop-blur-md bg-white/30 border border-white/40 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 p-8 w-full max-w-xs flex flex-col items-center"
           >
             <FaEnvelope className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">Email</h3>
-            <p className="text-sm text-gray-600">youremail@gmail.com</p>
+            <p className="text-sm text-gray-600">pintupollai7@gmail.com</p>
           </a>
 
           {/* Phone */}
           <div className="group backdrop-blur-md bg-white/30 border border-white/40 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 p-8 w-full max-w-xs flex flex-col items-center">
             <FaPhoneAlt className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">Phone</h3>
-            <p className="text-sm text-gray-600">+91-9876543210</p>
+            <p className="text-sm text-gray-600">+91-7438006632</p>
           </div>
 
           {/* Naukri / Job Profile */}
           <a
-            href="https://www.naukri.com"
+            href="https://www.naukri.com/mnjuser/profile"
             target="_blank"
             rel="noopener noreferrer"
             className="group backdrop-blur-md bg-white/30 border border-white/40 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 p-8 w-full max-w-xs flex flex-col items-center"
           >
             <FaBriefcase className="text-pink-600 text-5xl mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="font-semibold text-lg text-gray-800">Naukri</h3>
-            <p className="text-sm text-gray-600">naukri.com/yourprofile</p>
+            <p className="text-sm text-gray-600">naukri.com/pintupollai</p>
           </a>
         </div>
       </div>

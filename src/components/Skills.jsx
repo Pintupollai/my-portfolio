@@ -15,10 +15,10 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="bg-gradient-to-r from-yellow-100 via-yellow-200 to-yellow-100 py-20 px-6"
+      className="bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50 py-20 px-6 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900"
     >
       <div className="max-w-6xl mx-auto text-center">
-        <h2 className="text-4xl font-bold mb-12 text-gray-800 tracking-wide">
+        <h2 className="text-4xl font-bold mb-12 text-gray-800 dark:text-white tracking-wide">
           Technical Skills
         </h2>
 
@@ -26,11 +26,13 @@ export default function Skills() {
           {skills.map(({ icon, name, description }) => (
             <div
               key={name}
-              className="bg-white rounded-xl shadow-lg hover:shadow-2xl p-6 transition-transform duration-300 hover:-translate-y-2 hover:bg-yellow-50 border-t-4 border-yellow-400"
+              className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-2xl p-6 
+                         transition-transform duration-300 hover:-translate-y-2 
+                         hover:bg-blue-50 dark:hover:bg-gray-700 border-t-4 border-blue-400"
             >
               <div className="text-4xl mb-4">{icon}</div>
-              <h3 className="text-xl font-semibold mb-2 text-gray-800">{name}</h3>
-              <p className="text-sm text-gray-600">{description}</p>
+              <h3 className="text-xl font-semibold mb-2 text-gray-800 dark:text-gray-100">{name}</h3>
+              <p className="text-sm text-gray-600 dark:text-gray-400">{description}</p>
             </div>
           ))}
         </div>
